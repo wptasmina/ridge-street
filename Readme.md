@@ -2,7 +2,7 @@
 
 ![Ridge Street ScreenShot](./public/assets/main-page.webp)
 The website is currently deployed and available at:  
-[https://ridge-street-ui.netlify.app/](https://ridge-street-ui.netlify.app/)
+
 
 A modern financial services website specializing in hard money loans for real estate investors in Florida and Texas. The site showcases loan products, service areas, client testimonials, and provides an online application portal.
 
